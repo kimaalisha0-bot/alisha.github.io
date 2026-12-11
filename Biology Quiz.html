@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<!-- saved from url=(0029)http://127.0.0.1:5500/my.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <title>Biology Quiz</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(to right, #7f5af0, #a78bfa);
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+      overflow: hidden;
+    }
+
+    .background {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -1;
+      overflow: hidden;
+    }
+
+    .bubble {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: rgba(255, 255, 255, 0.2);
+      border-radius: 50%;
+      animation: float 10s infinite ease-in-out;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(100vh) scale(0.5);
+        opacity: 0;
+      }
+      50% {
+        opacity: 0.6;
+      }
+      100% {
+        transform: translateY(-10vh) scale(1.5);
+        opacity: 0;
+      }
+    }
+
+    .container {
+      padding: 2rem;
+      max-width: 700px;
+      margin: 5vh auto;
+      background-color: rgba(0, 0, 0, 0.2);
+      border-radius: 1rem;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    .question {
+      margin: 2rem 0;
+    }
+
+    button {
+      margin-top: 1rem;
+      padding: 0.5rem 1rem;
+      background-color: #9d4edd;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    #result {
+      margin-top: 1rem;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="background">
+    <!-- Generate random bubbles -->
+    <script>
+      for (let i = 0; i < 30; i++) {
+        const bubble = document.createElement("div");
+        bubble.classList.add("bubble");
+        bubble.style.left = `${Math.random() * 100}%`;
+        bubble.style.animationDuration = `${6 + Math.random() * 10}s`;
+        document.querySelector(".background").appendChild(bubble);
+      }
+    </script><div class="bubble" style="left: 46.1155%; animation-duration: 6.6593s;"></div><div class="bubble" style="left: 28.0909%; animation-duration: 6.03841s;"></div><div class="bubble" style="left: 65.0593%; animation-duration: 15.3547s;"></div><div class="bubble" style="left: 66.127%; animation-duration: 10.2889s;"></div><div class="bubble" style="left: 89.8368%; animation-duration: 10.3576s;"></div><div class="bubble" style="left: 36.7791%; animation-duration: 12.8505s;"></div><div class="bubble" style="left: 73.223%; animation-duration: 15.8249s;"></div><div class="bubble" style="left: 11.1088%; animation-duration: 15.8336s;"></div><div class="bubble" style="left: 32.3808%; animation-duration: 7.37127s;"></div><div class="bubble" style="left: 49.3657%; animation-duration: 10.4682s;"></div><div class="bubble" style="left: 66.2194%; animation-duration: 12.4072s;"></div><div class="bubble" style="left: 46.8688%; animation-duration: 8.9784s;"></div><div class="bubble" style="left: 93.1731%; animation-duration: 11.9616s;"></div><div class="bubble" style="left: 10.9087%; animation-duration: 13.0797s;"></div><div class="bubble" style="left: 69.7803%; animation-duration: 10.6812s;"></div><div class="bubble" style="left: 21.1314%; animation-duration: 13.1327s;"></div><div class="bubble" style="left: 34.4454%; animation-duration: 7.39959s;"></div><div class="bubble" style="left: 3.62744%; animation-duration: 15.1463s;"></div><div class="bubble" style="left: 11.292%; animation-duration: 11.3702s;"></div><div class="bubble" style="left: 45.9395%; animation-duration: 11.0662s;"></div><div class="bubble" style="left: 80.9971%; animation-duration: 9.43405s;"></div><div class="bubble" style="left: 5.25193%; animation-duration: 13.4674s;"></div><div class="bubble" style="left: 87.042%; animation-duration: 10.6004s;"></div><div class="bubble" style="left: 32.2086%; animation-duration: 7.91823s;"></div><div class="bubble" style="left: 54.3784%; animation-duration: 12.5394s;"></div><div class="bubble" style="left: 7.90457%; animation-duration: 8.36129s;"></div><div class="bubble" style="left: 19.171%; animation-duration: 12.5439s;"></div><div class="bubble" style="left: 96.7413%; animation-duration: 12.6646s;"></div><div class="bubble" style="left: 63.007%; animation-duration: 7.30288s;"></div><div class="bubble" style="left: 37.0304%; animation-duration: 15.4048s;"></div>
+  </div>
+
+  <div class="container">
+    <h1>Biology Quiz 🧠🌿</h1>
+    <div class="question">
+      <p>1. What is the powerhouse of the cell?</p>
+      <input type="radio" name="q1" value="a"> a) Nucleus<br>
+      <input type="radio" name="q1" value="b"> b) Mitochondria<br>
+      <input type="radio" name="q1" value="c"> c) Ribosome<br>
+    </div>
+    <div class="question">
+      <p>2. What is the basic unit of life?</p>
+      <input type="radio" name="q2" value="a"> a) Atom<br>
+      <input type="radio" name="q2" value="b"> b) Organ<br>
+      <input type="radio" name="q2" value="c"> c) Cell<br>
+    </div>
+    <div class="question">
+      <p>3. Which organ do humans use to breathe?</p>
+      <input type="radio" name="q3" value="a"> a) Heart<br>
+      <input type="radio" name="q3" value="b"> b) Liver<br>
+      <input type="radio" name="q3" value="c"> c) Lungs<br>
+    </div>
+    <button onclick="checkAnswers()">Submit</button>
+    <p id="result">You got 3/3 correct! 🌟</p>
+  </div>
+
+  <script>
+    function checkAnswers() {
+      let score = 0;
+      if (document.querySelector('input[name="q1"]:checked')?.value === "b") score++;
+      if (document.querySelector('input[name="q2"]:checked')?.value === "c") score++;
+      if (document.querySelector('input[name="q3"]:checked')?.value === "c") score++;
+
+      document.getElementById("result").innerText = `You got ${score}/3 correct! 🌟`;
+    }
+  </script>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>
